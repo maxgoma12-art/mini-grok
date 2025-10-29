@@ -1,0 +1,13 @@
+{
+  "history": [
+    {
+      "user": "Hello",
+      "grok": "**Hello Friend!**\n\nHow can I help you today?\n---"
+    },
+    {
+      "user": "hello",
+      "grok": "**Hey Friend!** How can I help you today?"
+    }
+  ],
+  "user_name": "Friend"
+}
